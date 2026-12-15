@@ -20,7 +20,7 @@ Plain static site (no build step), served by GitHub Pages from the repository ro
   and the top logo strip (`spar-strip.webp`/`.png`, phone split `iitbhu-logo-strip.webp` + `sparc-logo.webp`; source `spar.png`)
 - `assets/images/patrons/` — `p1.jpg` … `p3.jpg` (patron messages)
 - `assets/images/resource-persons/` — `p1` … `p10` (mixed .jpg/.jpeg/.png)
-- `assets/images/students/` — `p1.jpg` … `p4.jpg` (student coordinators)
+- `assets/images/students/` — `p1.jpg`, `p2.jpeg` (student coordinators)
 - `assets/images/payment/` — `upi-qr.png` (UPI QR in the Payment Details card)
 - `docs/` — PDFs linked from the page (payment guidelines, schedule)
 
