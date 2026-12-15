@@ -4,7 +4,7 @@ Website for **AI-Powered ZKP-Based Security Framework Integrating PQC and QKD fo
 
 Mode: Hybrid – Online / Offline (in person) at Dept. of CSE, IIT (BHU) Varanasi.
 
-Workshop Coordinator: Prof. Awaneesh Kumar Yadav, IIT (BHU) Varanasi
+Workshop Coordinator & Organizer: Prof. Awaneesh Kumar Yadav, IIT (BHU) Varanasi
 Co-organizer: Prof. Aikta Arya, IIT Dharwad
 
 Live site: [SITE URL]
