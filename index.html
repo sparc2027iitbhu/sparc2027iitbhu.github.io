@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks: a six-day hybrid workshop (online, or offline in person at the Department of Computer Science and Engineering, IIT (BHU) Varanasi), 28 Jan – 3 Feb 2027.">
+  <meta name="theme-color" content="#2E1A4F">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks | IIT (BHU) Varanasi">
+  <meta property="og:description" content="A six-day hybrid workshop (online, or offline in person at the Department of Computer Science and Engineering, IIT (BHU) Varanasi), 28 Jan – 3 Feb 2027 (6 days).">
+  <!-- TODO: replace [SITE URL] (no trailing slash) so this becomes an absolute URL -->
+  <meta property="og:image" content="[SITE URL]/assets/images/iitbhu/banner.webp">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="844">
+  <meta property="og:image:alt" content="Main building of IIT (BHU) Varanasi">
+  <meta property="og:url" content="[SITE URL]">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@600;700&family=Poppins&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks | IIT (BHU) Varanasi</title>
+</head>
+
+<body>
+  <!-- Logo strip: scrolls away; the navbar below then sticks to the top.
+       Desktop/tablet: spar-strip.webp (PNG fallback). Phones (<576px): the two logos side by side. -->
+  <header class="logo-strip">
+    <div class="container logo-strip__inner">
+      <picture class="logo-strip__full">
+        <source srcset="assets/images/iitbhu/spar-strip.webp" type="image/webp">
+        <img src="assets/images/iitbhu/spar-strip.png" width="1600" height="266"
+          alt="IIT (BHU) Varanasi and SPARC logos">
+      </picture>
+      <div class="logo-strip__split">
+        <img src="assets/images/iitbhu/iitbhu-logo-strip.webp" width="800" height="373" loading="lazy"
+          alt="IIT (BHU) Varanasi logo">
+        <img src="assets/images/iitbhu/sparc-logo.webp" width="800" height="332" loading="lazy"
+          alt="SPARC logo">
+      </div>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-xxl navbar-dark bg-primary-dark sticky-top shadow py-3">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">AI-ZKP-PQC-QKD Workshop</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a href="#about" class="nav-link text-light">About</a></li>
+          <li class="nav-item"><a href="#faculty" class="nav-link text-light">Resource Persons</a></li>
+          <li class="nav-item"><a href="#schedule" class="nav-link text-light">Program Schedule</a></li>
+          <li class="nav-item"><a href="#apply" class="nav-link text-light">How to Apply</a></li>
+          <li class="nav-item"><a href="#payment" class="nav-link text-light">Payment</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link text-light">Contact</a></li>
+          <li class="nav-item"><a href="#student_coordinator" class="nav-link text-light">Student Coordinators</a></li>
+          <li class="nav-item"><a href="#acknowledgment" class="nav-link text-light">Acknowledgment</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <style>
+    /* Custom styles for the navbar */
+    .navbar {
+      transition: background-color 0.3s ease;
+    }
+
+    .navbar:hover {
+      background-color: var(--navbar-hover-bg) !important;
+    }
+
+    .navbar-brand {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 1.5rem;
+    }
+
+    .nav-link {
+      font-family: 'Open Sans', sans-serif;
+      font-weight: 600;
+      transition: color 0.3s ease;
+      white-space: nowrap; /* full menu needs ~1360px, so it collapses below 1400px (navbar-expand-xxl) */
+    }
+
+    /* Phones: keep the brand and the menu button on one line */
+    @media (max-width: 575.98px) {
+      .navbar-brand {
+        font-size: 1.1rem;
+      }
+    }
+
+    /* !important needed to beat Bootstrap's .text-light, which also uses !important */
+    .navbar .nav-link:hover,
+    .navbar .nav-link:focus {
+      color: var(--accent) !important;
+    }
+  </style>
+
+<!-- Hero -->
+<div class="px-4 pt-4 pb-5 text-center" id="hero">
+
+  <!-- Banner: edit the text below directly.
+       Photos (made from assets/images/iitbhu/image_workshop_1.png, frame and rounded corners cropped off):
+       banner.webp = desktop/tablet (1920px), banner-sm.webp = phones (1000px, building side only) -->
+  <div class="hero-banner mx-auto mb-4">
+    <div class="hero-banner__media">
+      <picture>
+        <source media="(max-width: 767.98px)" srcset="assets/images/iitbhu/banner-sm.webp" type="image/webp" width="1000" height="686">
+        <img class="hero-banner__photo" src="assets/images/iitbhu/banner.webp" width="1920" height="844"
+          alt="Main building of IIT (BHU) Varanasi">
+      </picture>
+      <div class="hero-banner__overlay"></div>
+    </div>
+    <div class="hero-banner__content">
+      <p class="hero-banner__eyebrow">Six-day hybrid workshop</p>
+      <h2 class="hero-banner__title">AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks</h2>
+      <p class="hero-banner__org">Organized by the Department of Computer Science and Engineering, IIT (BHU) Varanasi</p>
+      <p class="hero-banner__dates">28 Jan &ndash; 3 Feb 2027 (6 days) &middot; Hybrid &middot; IIT (BHU) Varanasi</p>
+    </div>
+  </div>
+
+  <h1 class="hero__heading py-3">
+    AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks
+  </h1>
+
+  <div class="col-lg-6 mx-auto hero__text">
+    <p class="mb-4">
+      <span class="text-danger-aa" style="font-weight: bold;">Registration Deadline:</span> <span style="color: var(--primary);">25 January 2027</span><br>
+      <span style="font-weight: bold;">Workshop Dates:</span> <span style="color: var(--primary);">28 Jan &ndash; 3 Feb 2027 (6 days)</span><br>
+      <span style="font-weight: bold;">Mode:</span> <span style="color: var(--primary);">Hybrid &ndash; Online / Offline (in person) at Dept. of CSE, IIT (BHU) Varanasi</span>
+    </p>
+
+    <div class="marquee-container">
+      <marquee behavior="scroll" direction="left" scrollamount="5" onmouseover="this.stop();" onmouseout="this.start();">
+        <b>
+          Hybrid workshop (online / in person at IIT (BHU) Varanasi): 28 Jan &ndash; 3 Feb 2027 (6 days) &middot; Register by 25 January 2027 &middot;
+          <a href="#payment">See the payment details and how to register.</a>
+        </b>
+      </marquee>
+    </div>
+
+    <a class="btn btn-register mt-4" href="https://docs.google.com/forms/d/e/[PUBLIC-FORM-ID]/viewform" target="_blank" rel="noopener">Register Now</a>
+  </div>
+</div>
+
+<style>
+  #hero {
+    background-color: var(--tint);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .hero__heading {
+    font-size: 2.5rem;
+    color: var(--heading-dark);
+    font-weight: bold;
+  }
+
+  @media (max-width: 575.98px) {
+    .hero__heading {
+      font-size: 1.75rem;
+    }
+  }
+
+  .hero__text p {
+    font-size: 1.2rem;
+    color: var(--text-muted-dark);
+  }
+
+  .marquee-container {
+    background-color: var(--tint-strong);
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 20px;
+  }
+
+  .marquee-container a {
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: bold;
+  }
+</style>
+
+<section class="px-4 py-5 container" id="apply">
+    <h1 class="text-center pb-4">Registration Details</h1>
+    <!-- TODO: replace [PUBLIC-FORM-ID] in every registration link on this page (the public /viewform link, NOT /edit) -->
+    <p>The workshop is hybrid: you can attend online or offline (in person) at the Department of Computer Science and Engineering, IIT (BHU) Varanasi. To register, please fill out the <a href="https://docs.google.com/forms/d/e/[PUBLIC-FORM-ID]/viewform" target="_blank" rel="noopener">registration form</a> by 25 January 2027.</p>
+
+  <!-- Registration fee: on phones (<576px) each category becomes a card (style.css, "Registration fee table") -->
+  <h2 class="fees__heading">Registration Fee</h2>
+  <table class="fees">
+    <caption class="visually-hidden">Registration fee by category and mode of participation</caption>
+    <thead>
+      <tr>
+        <th scope="col">Category</th>
+        <th scope="col">Online</th>
+        <th scope="col">Offline (in person)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Students (UG / PG / PhD scholars)</th>
+        <td data-label="Online">₹1,500</td>
+        <td data-label="Offline (in person)" class="fees__offline">₹3,500</td>
+      </tr>
+      <tr>
+        <th scope="row">Faculty</th>
+        <td data-label="Online">₹2,000</td>
+        <td data-label="Offline (in person)" class="fees__offline">₹4,000</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="fees__note">UG/PG students and PhD scholars pay the student fee. Registration closes on 25 January 2027 for both modes.</p>
+
+  <p class="text-center my-4">
+    <a class="btn btn-register" href="https://docs.google.com/forms/d/e/[PUBLIC-FORM-ID]/viewform" target="_blank" rel="noopener">Register Now</a>
+  </p>
+
+  <div class="table-responsive text-center">
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th colspan="2">Workshop Registration Details</th>
+            </tr>
+            <tr>
+                <th>Details</th>
+                <th>Information</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td colspan="2"><strong>Registration (applicable till 25 January 2027, both modes)</strong></td>
+            </tr>
+            <tr>
+                <td>Registration fee (with certificate of participation)</td>
+                <td>As per the fee table above (based on category and mode)</td>
+            </tr>
+            <tr>
+                <td><strong>Workshop Details</strong></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Dates</td>
+                <td>28 Jan &ndash; 3 Feb 2027 (6 days)</td>
+            </tr>
+            <tr>
+                <td>Mode / Venue</td>
+                <td>Hybrid &ndash; Online / Offline (in person) at Dept. of CSE, IIT (BHU) Varanasi</td>
+            </tr>
+            <tr>
+                <td>Organized by</td>
+                <td>Department of Computer Science and Engineering, IIT (BHU) Varanasi</td>
+            </tr>
+            <tr>
+                <td>Notification</td>
+                <td>Candidates can directly register for the workshop after confirming the payment.</td>
+            </tr>
+        </tbody>
+    </table>
+  </div>
+
+  <!-- Payment Details: official IIT (BHU) CEP account. Copy numbers exactly; do not reformat. -->
+  <div class="payment" id="payment">
+    <div class="row g-4">
+      <div class="col-md">
+        <h2 class="payment__heading">Payment Details</h2>
+        <p>The registration fee must be paid only to the official IIT (BHU) RISE CEP account given below. Payments to any other account will not be accepted.</p>
+        <p>Pay by bank transfer (NEFT/RTGS/IMPS) or scan the UPI QR code.</p>
+
+        <table class="payment__table">
+          <tbody>
+            <tr>
+              <th scope="row">Account Name</th>
+              <td>IIT(BHU) RISE CEP</td>
+            </tr>
+            <tr>
+              <th scope="row">Account Number</th>
+              <td>
+                <span class="payment__mono" id="pay-account">217905002235</span>
+                <button type="button" class="payment__copy" data-copy="pay-account" aria-label="Copy account number">Copy</button>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">IFSC Code</th>
+              <td>
+                <span class="payment__mono" id="pay-ifsc">ICIC0002179</span>
+                <button type="button" class="payment__copy" data-copy="pay-ifsc" aria-label="Copy IFSC code">Copy</button>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">Account Type</th>
+              <td>Current</td>
+            </tr>
+            <tr>
+              <th scope="row">Bank</th>
+              <td>ICICI Bank</td>
+            </tr>
+            <tr>
+              <th scope="row">Branch Address</th>
+              <td>36/10, P.J.R. Shital Complex, Durgakund–Lanka Road, Varanasi – 221005, Uttar Pradesh</td>
+            </tr>
+            <tr>
+              <th scope="row">Amount</th>
+              <td>As per the fee table above (based on category and mode)</td>
+            </tr>
+          </tbody>
+        </table>
+        <span class="visually-hidden" role="status" id="payment-copy-status"></span>
+
+        <h3 class="payment__subheading">How to register</h3>
+        <ol class="payment__steps">
+          <li>Choose your mode (Online / Offline) and check the fee for your category.</li>
+          <li>Pay by bank transfer or UPI. In the remarks write <span class="payment__mono">&ldquo;UID237 – Your Full Name&rdquo;</span>.</li>
+          <li>Save the UTR number and a screenshot/PDF of the payment.</li>
+          <li>Fill in the <a href="https://docs.google.com/forms/d/e/[PUBLIC-FORM-ID]/viewform" target="_blank" rel="noopener">registration form</a>, choose your Mode of Participation and upload the payment receipt.</li>
+          <li>Registration closes on 25 January 2027.</li>
+        </ol>
+
+        <!-- TODO: replace [CONTACT EMAIL] -->
+        <p class="payment__note">For payment-related queries, write to <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a>. Workshop UID No. 237, CEP, IIT (BHU) Varanasi.</p>
+      </div>
+
+      <!-- UPI QR: right of the bank details; below them on phones.
+           Stays hidden until assets/images/payment/upi-qr.png exists, so a missing file never shows a broken image. -->
+      <div class="col-md-4 col-lg-3 payment__qr" hidden>
+        <figure class="payment__qr-figure">
+          <img src="assets/images/payment/upi-qr.png" alt="UPI QR code for IIT(BHU) RISE CEP account"
+            onload="this.closest('.payment__qr').hidden = false;">
+          <figcaption>Scan &amp; Pay via UPI &ndash; IIT(BHU) RISE CEP (ICICI Bank)</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  /* Payment Details: "Copy" buttons. Uses the clipboard API; if that is unavailable
+     or refused, selects the text so it can be copied by hand. */
+  document.querySelectorAll('.payment__copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.dataset.copy);
+      var text = el.textContent.trim();
+      var status = document.getElementById('payment-copy-status');
+
+      function show(msg) {
+        btn.dataset.tip = msg;
+        btn.classList.add('is-tip');
+        status.textContent = msg;
+        clearTimeout(btn._tipTimer);
+        btn._tipTimer = setTimeout(function () { btn.classList.remove('is-tip'); }, 1500);
+      }
+
+      function selectText() {
+        var range = document.createRange();
+        range.selectNodeContents(el);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        show('Selected, copy it now');
+      }
+
+      if (!(navigator.clipboard && navigator.clipboard.writeText)) {
+        selectText();
+        return;
+      }
+      // settle once: success, failure, or no answer within 1 s (falls back to selecting)
+      var settled = false;
+      function settle(ok) {
+        if (settled) return;
+        settled = true;
+        clearTimeout(guard);
+        if (ok) { show('Copied!'); } else { selectText(); }
+      }
+      var guard = setTimeout(function () { settle(false); }, 1000);
+      navigator.clipboard.writeText(text).then(function () { settle(true); }, function () { settle(false); });
+    });
+  });
+</script>
+
+
+
+  <!-- Welcome -->
+  <section class="bg-light pt-5">
+    <div class="px-4 pb-4 container ">
+      <h1 class="text-center pb-4">Welcome</h1>
+      <p>We are pleased to welcome you to the hybrid workshop (online and in person at IIT (BHU) Varanasi) &ldquo;AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks&rdquo;, organized by the Department of Computer Science and Engineering, IIT (BHU) Varanasi. The advent of large-scale quantum computers threatens the public-key cryptography that protects today's communication systems, while 5G/6G networks, with network slicing, massive device connectivity and edge computing, widen the attack surface and raise new demands for privacy and trust. This workshop addresses these challenges together: it examines how post-quantum cryptography and quantum key distribution secure key establishment against quantum adversaries, how zero-knowledge proofs enable privacy-preserving authentication without revealing sensitive information, and how AI-driven techniques detect and respond to threats in real time. We invite you to join us in exploring these ideas and in contributing to the security of next-generation networks.</p>
+
+
+      <h2 class="patrons__heading text-center">Messages from the Patrons</h2>
+
+      <div class="patrons">
+
+        <!-- Patron p1: photo at assets/images/patrons/p1.jpg -->
+        <div class="row patron">
+          <div class="col-md-4 col-lg-3 patron__photo-col">
+            <img src="assets/images/patrons/p1.jpg" class="patron__photo" alt="Prof. Amit Patra">
+          </div>
+          <div class="col-md-8 col-lg-9">
+            <div class="patron__title">Message from the Director</div>
+            <span class="patron__quote patron__quote--open" aria-hidden="true">&#8220;</span>
+            <!-- DRAFT MESSAGE: needs approval from the person -->
+            <i>
+              It gives me great pleasure to welcome you to the hybrid workshop on &ldquo;AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks&rdquo;, organized by the Department of Computer Science and Engineering, IIT (BHU) Varanasi. As communication networks evolve towards 5G and 6G, and quantum computing challenges the foundations of today's cryptography, building trustworthy and future-ready security has become a national and global priority. This workshop brings together distinguished experts from India and abroad to share their knowledge on these frontier areas. I encourage every participant to engage actively, ask bold questions and make the most of this opportunity to learn and collaborate. I wish the workshop great success.
+            </i>
+            <!-- /DRAFT MESSAGE -->
+            <span class="patron__quote patron__quote--close" aria-hidden="true">&#8221;</span>
+            <span class="patron__sign">
+              &ndash; Prof. Amit Patra<br>
+              Director<br>
+              IIT (BHU) Varanasi
+            </span>
+          </div>
+        </div>
+
+        <!-- Patron p2: photo at assets/images/patrons/p2.jpg -->
+        <div class="row patron">
+          <div class="col-md-4 col-lg-3 patron__photo-col">
+            <img src="assets/images/patrons/p2.jpg" class="patron__photo" alt="Prof. Bhaskar Biswas">
+          </div>
+          <div class="col-md-8 col-lg-9">
+            <div class="patron__title">Message from the Head of Department</div>
+            <span class="patron__quote patron__quote--open" aria-hidden="true">&#8220;</span>
+            <!-- DRAFT MESSAGE: needs approval from the person -->
+            <i>
+              On behalf of the Department of Computer Science and Engineering, IIT (BHU) Varanasi, I warmly welcome all participants to this workshop. Security is no longer an afterthought in network design. It has to be built in from the start, using advances in artificial intelligence, zero-knowledge proofs, post-quantum cryptography and quantum key distribution. Over these six days, you will learn from leading researchers, take part in focused sessions and explore research directions that will shape the next generation of networks. I am confident this program will spark new ideas and lasting collaborations. I look forward to your enthusiastic participation.
+            </i>
+            <!-- /DRAFT MESSAGE -->
+            <span class="patron__quote patron__quote--close" aria-hidden="true">&#8221;</span>
+            <span class="patron__sign">
+              &ndash; Prof. Bhaskar Biswas<br>
+              Head, Department of Computer Science and Engineering<br>
+              IIT (BHU) Varanasi
+            </span>
+          </div>
+        </div>
+
+        <!-- Patron p3: photo at assets/images/patrons/p3.jpg -->
+        <div class="row patron">
+          <div class="col-md-4 col-lg-3 patron__photo-col">
+            <img src="assets/images/patrons/p3.png" class="patron__photo" alt="Dr. Awaneesh Kumar Yadav">
+          </div>
+          <div class="col-md-8 col-lg-9">
+            <div class="patron__title">Message from the Workshop Coordinator</div>
+            <span class="patron__quote patron__quote--open" aria-hidden="true">&#8220;</span>
+            <!-- DRAFT MESSAGE: needs approval from the person -->
+            <i>
+              I am delighted to welcome you to this six-day hybrid workshop. Our aim is to bring together the key building blocks of next-generation network security (AI-driven threat detection, zero-knowledge proofs for privacy-preserving authentication, post-quantum cryptography and quantum key distribution) into one coherent framework, and to show how they apply to real 5G/6G systems. We have assembled an outstanding panel of resource persons, and the sessions are designed to give you both a strong foundation and a clear view of open research problems. I encourage you to interact freely with the speakers and your fellow participants. Welcome aboard, and I wish you a rewarding learning experience.
+            </i>
+            <!-- /DRAFT MESSAGE -->
+            <span class="patron__quote patron__quote--close" aria-hidden="true">&#8221;</span>
+            <span class="patron__sign">
+              &ndash; Dr. Awaneesh Kumar Yadav<br>
+              Assistant Professor, Department of Computer Science and Engineering<br>
+              IIT (BHU) Varanasi
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+
+      <h4 class="pt-3">This mentorship program covers the following research areas:</h4>
+        <ul>
+          <li>AI/ML for intrusion and anomaly detection in 5G/6G networks</li>
+          <li>Zero-Knowledge Proofs (zk-SNARKs, zk-STARKs, Sigma protocols) for privacy-preserving authentication</li>
+          <li>Post-Quantum Cryptography: lattice-based schemes and the NIST PQC standards (ML-KEM, ML-DSA)</li>
+          <li>Quantum Key Distribution protocols (BB84, E91) and their integration with classical networks</li>
+          <li>Hybrid classical&ndash;quantum security architectures</li>
+          <li>Security of network slicing, SDN/NFV and edge computing in 5G/6G</li>
+          <li>Lightweight authentication and key agreement for IoT and massive machine-type communications</li>
+          <li>Privacy-preserving and federated learning for network security</li>
+          <li>Blockchain and decentralized trust for next-generation networks</li>
+          <li>Standards, threat models and future research directions</li>
+        </ul>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section>
+    <div class="px-4 py-5 container" id="about">
+      <h1 class="text-center pb-4">About</h1>
+      <p>&ldquo;AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks&rdquo; is a six-day hybrid workshop and mentorship program (online and in person at IIT (BHU) Varanasi) organized by the Department of Computer Science and Engineering, IIT (BHU) Varanasi, focused on building secure next-generation 5G/6G networks. The program presents an integrated security framework in which each technology addresses a distinct need: artificial intelligence (AI) provides adaptive detection of intrusions and anomalies; Zero-Knowledge Proofs (ZKP) allow users and devices to authenticate without disclosing sensitive information; Post-Quantum Cryptography (PQC) provides key exchange and digital signatures that resist attacks by quantum computers; and Quantum Key Distribution (QKD) establishes keys whose security rests on the laws of physics.</p>
+      <p>The workshop is intended for undergraduate and postgraduate students, PhD scholars, faculty members and researchers from industry. It comprises expert talks by distinguished resource persons, hands-on sessions that put the concepts into practice, and mentorship that guides participants from foundational ideas to open research problems in the security of next-generation networks.</p>
+    </div>
+  </section>
+
+
+  <!-- Resource Persons: photos at assets/images/resource-persons/p1 ... p10 (see README.txt there) -->
+  <section class="px-4" id="faculty">
+    <section class="container">
+      <h1 class="text-center py-5 border-top">Our Resource Persons</h1>
+      <p class="text-center">Participants in this workshop will receive guidance and mentorship from the following resource persons:</p>
+      <div class="row gx-5 gy-4 pt-3 justify-content-center">
+
+        <!-- p1 -->
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card border-0 h-100">
+            <img src="assets/images/resource-persons/p1.jpg" class="card-img-top mx-auto rounded-circle person-photo" alt="Prof. Brij Bhooshan Gupta">
+            <div class="card-body bg-tint mt-2">
+              <h6 class="card-title text-center"><a href="https://csie.asia.edu.tw/en/brief/associate_professors_2/Brij-Bhooshan-Gupta-57465778" target="_blank" rel="noopener">Prof. Brij Bhooshan Gupta</a></h6>
+              <p class="card-text text-center">Distinguished Professor, Dept. of Computer Science &amp; Information Engineering, Asia University, Taiwan</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p2 -->
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card border-0 h-100">
+            <img src="assets/images/resource-persons/p2.png" class="card-img-top mx-auto rounded-circle person-photo" alt="Dr. Arijit Karati">
+            <div class="card-body bg-tint mt-2">
+              <h6 class="card-title text-center"><a href="https://sites.google.com/site/oryjyt/home" target="_blank" rel="noopener">Dr. Arijit Karati</a></h6>
+              <p class="card-text text-center">Associate Professor, Dept. of Computer Science and Engineering, National Sun Yat-sen University, Taiwan</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p3 -->
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card border-0 h-100">
+            <img src="assets/images/resource-persons/p3.jpeg" class="card-img-top mx-auto rounded-circle person-photo" alt="Prof. Manoj Misra">
+            <div class="card-body bg-tint mt-2">
+              <h6 class="card-title text-center"><a href="https://iitr.ac.in/~CSE/Manoj_Mishra" target="_blank" rel="noopener">Prof. Manoj Misra</a></h6>
+              <p class="card-text text-center">Professor, Dept. of Computer Science and Engineering, IIT Roorkee</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p4 -->
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card border-0 h-100">
+            <img src="assets/images/resource-persons/p4.jpg" class="card-img-top mx-auto rounded-circle person-photo" alt="Prof. Sugata Gangopadhyay">
+            <div class="card-body bg-tint mt-2">
+              <h6 class="card-title text-center"><a href="https://www.iitr.ac.in/~CSE/Gangopadhyay_Sugata" target="_blank" rel="noopener">Prof. Sugata Gangopadhyay</a></h6>
+              <p class="card-text text-center">Professor, Dept. of Computer Science and Engineering, IIT Roorkee</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p5 -->
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card border-0 h-100">
+            <img src="assets/images/resource-persons/p5.jpg" class="card-img-top mx-auto rounded-circle person-photo" alt="Prof. Nitin Auluck">
+            <div class="card-body bg-tint mt-2">
+              <h6 class="card-title text-center"><a href="https://sites.google.com/iitrpr.ac.in/nauluck/home" target="_blank" rel="noopener">Prof. Nitin Auluck</a></h6>
+              <p class="card-text text-center">Professor, Dept. of Computer Science and Engineering, IIT Ropar</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p6 -->
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card border-0 h-100">
+            <img src="assets/images/resource-persons/p6.jpg" class="card-img-top mx-auto rounded-circle person-photo" alt="Dr. Bhupendra Singh">
+            <div class="card-body bg-tint mt-2">
+              <!-- TODO: replace "#" with Dr. Bhupendra Singh's official profile link -->
+              <h6 class="card-title text-center"><a href="https://rocketreach.co/bhupendra-singh-email_153985568" target="_blank" rel="noopener">Dr. Bhupendra Singh</a></h6>
+              <p class="card-text text-center">DRDO</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p7 -->
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card border-0 h-100">
+            <img src="assets/images/resource-persons/p7.jpeg" class="card-img-top mx-auto rounded-circle person-photo" alt="Dr. Pradumn K. Pandey">
+            <div class="card-body bg-tint mt-2">
+              <h6 class="card-title text-center"><a href="https://iitr.ac.in/Departments/Computer%20Science%20and%20Engineering%20Department/People/Faculty/100871.html" target="_blank" rel="noopener">Dr. Pradumn K. Pandey</a></h6>
+              <p class="card-text text-center">Associate Professor, Dept. of Computer Science and Engineering, IIT Roorkee</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p8 -->
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card border-0 h-100">
+            <img src="assets/images/resource-persons/p8.png" class="card-img-top mx-auto rounded-circle person-photo" alt="Dr. Awaneesh Kumar Yadav">
+            <div class="card-body bg-tint mt-2">
+              <h6 class="card-title text-center"><a href="https://www.iitbhu.ac.in/hi/user/410" target="_blank" rel="noopener">Dr. Awaneesh Kumar Yadav</a></h6>
+              <p class="card-text text-center">Assistant Professor, Dept. of Computer Science and Engineering, IIT (BHU) Varanasi</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p9 -->
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card border-0 h-100">
+            <img src="assets/images/resource-persons/p9.jpeg" class="card-img-top mx-auto rounded-circle person-photo" alt="Dr. Aikta Arya">
+            <div class="card-body bg-tint mt-2">
+              <h6 class="card-title text-center"><a href="https://www.iitdh.ac.in/user-profile/aikta-arya" target="_blank" rel="noopener">Dr. Aikta Arya</a></h6>
+              <p class="card-text text-center">Visiting Assistant Professor, Computer Science and Engineering, IIT Dharwad</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p10 -->
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card border-0 h-100">
+            <img src="assets/images/resource-persons/p10.jpeg" class="card-img-top mx-auto rounded-circle person-photo" alt="Dr. Anuj Sachan">
+            <div class="card-body bg-tint mt-2">
+              <h6 class="card-title text-center"><a href="https://www.jnu.ac.in/content/anujsachan" target="_blank" rel="noopener">Dr. Anuj Sachan</a></h6>
+              <p class="card-text text-center">Assistant Professor, School of Computer &amp; Systems Sciences, Jawaharlal Nehru University, New Delhi</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </section>
+
+  <!-- Schedule -->
+  <section class="bg-light mt-5">
+    <div class="px-4 py-5  container" id="schedule">
+      <h1 class="text-center pb-4">Program Schedule</h1>
+
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th scope="col">Event</th>
+            <th scope="col">Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Registration opens</td>
+            <td class="text-danger-aa">[REGISTRATION OPEN DATE]</td>
+          </tr>
+          <tr>
+            <td>Registration and payment deadline</td>
+            <td class="text-danger-aa">25 January 2027</td>
+          </tr>
+          <tr>
+            <td>Workshop sessions, hybrid: online / in person at Dept. of CSE, IIT (BHU) Varanasi (expert talks, hands-on sessions and mentorship)</td>
+            <td>28 Jan &ndash; 3 Feb 2027 (6 days)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="mb-0">
+        <!-- TODO: upload the schedule PDF to this path -->
+        The detailed session-wise schedule of the workshop is available <a href="docs/[SCHEDULE].pdf" target="_blank" rel="noopener">here</a>.
+      </p>
+    </div>
+  </section>
+
+
+<section class="bg-light">
+  <div class="px-4 py-5  container" id="contact">
+    <h1 class="text-center pb-4">Contact</h1>
+    <!-- TODO: replace [CONTACT EMAIL] in both places below -->
+    <p>Please feel free to reach out to us at <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a></p>
+    <address class="mb-0">
+      Department of Computer Science and Engineering<br>
+      Indian Institute of Technology (BHU) Varanasi<br>
+      Varanasi, Uttar Pradesh 221005, India
+    </address>
+
+    <h2 class="venue__heading">Venue (for offline participants)</h2>
+    <p>Department of Computer Science and Engineering, IIT (BHU) Varanasi, Uttar Pradesh &ndash; 221005</p>
+    <div class="ratio ratio-16x9 venue__map">
+      <iframe src="https://www.google.com/maps?q=Department+of+Computer+Science+and+Engineering,+IIT+(BHU)+Varanasi&amp;output=embed"
+        title="Map: Department of Computer Science and Engineering, IIT (BHU) Varanasi"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+  <!-- Student Coordinators: photos at assets/images/students/p1.jpg ... p4.jpg (see README.txt there) -->
+   <section class="px-4" id="student_coordinator">
+    <section class="container">
+      <h1 class="text-center py-5">Student Coordinators</h1>
+      <div class="row gx-5 gy-4 pt-3 pb-5 justify-content-center">
+
+        <!-- p1 -->
+        <div class="col-sm-6 col-lg-3">
+          <div class="card border-0 h-100">
+            <img src="assets/images/students/p1.jpg" class="card-img-top mx-auto rounded-circle person-photo" alt="Abhinav Dogra">
+            <div class="card-body bg-tint mt-2">
+              <!-- TODO: replace "#" with the profile link -->
+              <h6 class="card-title text-center"><a href="https://www.linkedin.com/in/abhinav-dogra0/" target="_blank" rel="noopener">Abhinav Dogra</a></h6>
+              <p class="card-text text-center">M.Tech (Research) Scholar, IIT Mandi</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p2 -->
+        <div class="col-sm-6 col-lg-3">
+          <div class="card border-0 h-100">
+            <img src="assets/images/students/p2.jpg" class="card-img-top mx-auto rounded-circle person-photo" alt="Divyanshi">
+            <div class="card-body bg-tint mt-2">
+              <!-- TODO: replace "#" with the profile link -->
+              <h6 class="card-title text-center"><a href="#" target="_blank" rel="noopener">Divyanshi</a></h6>
+              <p class="card-text text-center">PhD Scholar, IIT (BHU) Varanasi</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p3 -->
+        <div class="col-sm-6 col-lg-3">
+          <div class="card border-0 h-100">
+            <img src="assets/images/students/p3.jpg" class="card-img-top mx-auto rounded-circle person-photo" alt="Ujwal">
+            <div class="card-body bg-tint mt-2">
+              <!-- TODO: replace "#" with the profile link -->
+              <h6 class="card-title text-center"><a href="#" target="_blank" rel="noopener">Ujwal</a></h6>
+              <p class="card-text text-center">PhD Scholar, IIT Roorkee</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- p4 -->
+        <div class="col-sm-6 col-lg-3">
+          <div class="card border-0 h-100">
+            <img src="assets/images/students/p4.jpg" class="card-img-top mx-auto rounded-circle person-photo" alt="Atul">
+            <div class="card-body bg-tint mt-2">
+              <!-- TODO: replace "#" with the profile link -->
+              <h6 class="card-title text-center"><a href="#" target="_blank" rel="noopener">Atul</a></h6>
+              <p class="card-text text-center">PhD Scholar, IIT Roorkee</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </section>
+
+
+  <!-- Acknowledgment -->
+  <section class="bg-light">
+  <div class="px-4 py-5  container" id="acknowledgment">
+    <h1 class="text-center pb-4">Acknowledgment</h1>
+    <p>We express our sincere gratitude to Prof. Amit Patra, Director, IIT (BHU) Varanasi, and Prof. Bhaskar Biswas, Head, Department of Computer Science and Engineering, IIT (BHU) Varanasi, for their encouragement and support in organizing this workshop. We thank all the resource persons for generously sharing their time and expertise, and the student coordinators for their dedicated efforts in planning and conducting the program. We gratefully acknowledge SPARC (Scheme for Promotion of Academic and Research Collaboration), Ministry of Education, Government of India, for supporting this initiative. We are particularly grateful to Dr. Awaneesh Kumar Yadav, Workshop Coordinator, for leading the effort to bring the workshop &ldquo;AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks&rdquo; to life.</p>
+  </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
