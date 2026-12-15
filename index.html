@@ -34,7 +34,7 @@
 <body>
   <!-- Logo strip: scrolls away; the navbar below then sticks to the top.
        Desktop/tablet: spar-strip.webp (PNG fallback). Phones (<576px): the two logos side by side. -->
-  <header class="logo-strip">
+  <header class="logo-strip" id="top">
     <div class="container logo-strip__inner">
       <picture class="logo-strip__full">
         <source srcset="assets/images/iitbhu/spar-strip.webp" type="image/webp">
@@ -51,9 +51,9 @@
   </header>
 
   <!-- Navbar -->
-  <nav class="navbar navbar-expand-xxl navbar-dark bg-primary-dark sticky-top shadow py-3">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary-dark sticky-top shadow py-3">
     <div class="container-fluid">
-      <a class="navbar-brand" href="#">AI-ZKP-PQC-QKD Workshop</a>
+      <a class="navbar-brand" href="#top">AI-ZKP-PQC-QKD Workshop</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
         aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
@@ -72,43 +72,7 @@
       </div>
     </div>
   </nav>
-
-  <style>
-    /* Custom styles for the navbar */
-    .navbar {
-      transition: background-color 0.3s ease;
-    }
-
-    .navbar:hover {
-      background-color: var(--navbar-hover-bg) !important;
-    }
-
-    .navbar-brand {
-      font-family: 'Poppins', sans-serif;
-      font-weight: 700;
-      font-size: 1.5rem;
-    }
-
-    .nav-link {
-      font-family: 'Open Sans', sans-serif;
-      font-weight: 600;
-      transition: color 0.3s ease;
-      white-space: nowrap; /* full menu needs ~1360px, so it collapses below 1400px (navbar-expand-xxl) */
-    }
-
-    /* Phones: keep the brand and the menu button on one line */
-    @media (max-width: 575.98px) {
-      .navbar-brand {
-        font-size: 1.1rem;
-      }
-    }
-
-    /* !important needed to beat Bootstrap's .text-light, which also uses !important */
-    .navbar .nav-link:hover,
-    .navbar .nav-link:focus {
-      color: var(--accent) !important;
-    }
-  </style>
+  <!-- Navbar styles live in style.css (shared with schedule.html) -->
 
 <!-- Hero -->
 <div class="px-4 pt-4 pb-5 text-center" id="hero">
@@ -152,8 +116,6 @@
         </b>
       </marquee>
     </div>
-
-    <a class="btn btn-register mt-4" href="https://docs.google.com/forms/d/e/[PUBLIC-FORM-ID]/viewform" target="_blank" rel="noopener">Register Now</a>
   </div>
 </div>
 
@@ -197,8 +159,7 @@
 
 <section class="px-4 py-5 container" id="apply">
     <h1 class="text-center pb-4">Registration Details</h1>
-    <!-- TODO: replace [PUBLIC-FORM-ID] in every registration link on this page (the public /viewform link, NOT /edit) -->
-    <p>The workshop is hybrid: you can attend online or offline (in person) at the Department of Computer Science and Engineering, IIT (BHU) Varanasi. To register, please fill out the <a href="https://docs.google.com/forms/d/e/[PUBLIC-FORM-ID]/viewform" target="_blank" rel="noopener">registration form</a> by 25 January 2027.</p>
+    <p>The workshop is hybrid: you can attend online or offline (in person) at the Department of Computer Science and Engineering, IIT (BHU) Varanasi. To register, please fill out the <a href="https://forms.gle/dDvSqf4kAVV9xaCVA" target="_blank" rel="noopener">registration form</a> by 25 January 2027.</p>
 
   <!-- Registration fee: on phones (<576px) each category becomes a card (style.css, "Registration fee table") -->
   <h2 class="fees__heading">Registration Fee</h2>
@@ -225,10 +186,6 @@
     </tbody>
   </table>
   <p class="fees__note">UG/PG students and PhD scholars pay the student fee. Registration closes on 25 January 2027 for both modes.</p>
-
-  <p class="text-center my-4">
-    <a class="btn btn-register" href="https://docs.google.com/forms/d/e/[PUBLIC-FORM-ID]/viewform" target="_blank" rel="noopener">Register Now</a>
-  </p>
 
   <div class="table-responsive text-center">
     <table class="table table-bordered table-striped">
@@ -273,7 +230,7 @@
   </div>
 
   <!-- Payment Details: official IIT (BHU) CEP account. Copy numbers exactly; do not reformat. -->
-  <div class="payment" id="payment">
+  <div class="payment anchor" id="payment">
     <div class="row g-4">
       <div class="col-md">
         <h2 class="payment__heading">Payment Details</h2>
@@ -325,12 +282,11 @@
           <li>Choose your mode (Online / Offline) and check the fee for your category.</li>
           <li>Pay by bank transfer or UPI. In the remarks write <span class="payment__mono">&ldquo;UID237 – Your Full Name&rdquo;</span>.</li>
           <li>Save the UTR number and a screenshot/PDF of the payment.</li>
-          <li>Fill in the <a href="https://docs.google.com/forms/d/e/[PUBLIC-FORM-ID]/viewform" target="_blank" rel="noopener">registration form</a>, choose your Mode of Participation and upload the payment receipt.</li>
+          <li>Fill in the <a href="https://forms.gle/dDvSqf4kAVV9xaCVA" target="_blank" rel="noopener">registration form</a>, choose your Mode of Participation and upload the payment receipt.</li>
           <li>Registration closes on 25 January 2027.</li>
         </ol>
 
-        <!-- TODO: replace [CONTACT EMAIL] -->
-        <p class="payment__note">For payment-related queries, write to <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a>. Workshop UID No. 237, CEP, IIT (BHU) Varanasi.</p>
+        <p class="payment__note">For payment-related queries, write to <a href="mailto:sparc2027iitbhu@gmail.com">sparc2027iitbhu@gmail.com</a>. Workshop UID No. 237, CEP, IIT (BHU) Varanasi.</p>
       </div>
 
       <!-- UPI QR: right of the bank details; below them on phones.
@@ -490,7 +446,7 @@
 
   <!-- About -->
   <section>
-    <div class="px-4 py-5 container" id="about">
+    <div class="px-4 py-5 container anchor" id="about">
       <h1 class="text-center pb-4">About</h1>
       <p>&ldquo;AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks&rdquo; is a six-day hybrid workshop and mentorship program (online and in person at IIT (BHU) Varanasi) organized by the Department of Computer Science and Engineering, IIT (BHU) Varanasi, focused on building secure next-generation 5G/6G networks. The program presents an integrated security framework in which each technology addresses a distinct need: artificial intelligence (AI) provides adaptive detection of intrusions and anomalies; Zero-Knowledge Proofs (ZKP) allow users and devices to authenticate without disclosing sensitive information; Post-Quantum Cryptography (PQC) provides key exchange and digital signatures that resist attacks by quantum computers; and Quantum Key Distribution (QKD) establishes keys whose security rests on the laws of physics.</p>
       <p>The workshop is intended for undergraduate and postgraduate students, PhD scholars, faculty members and researchers from industry. It comprises expert talks by distinguished resource persons, hands-on sessions that put the concepts into practice, and mentorship that guides participants from foundational ideas to open research problems in the security of next-generation networks.</p>
@@ -622,7 +578,7 @@
 
   <!-- Schedule -->
   <section class="bg-light mt-5">
-    <div class="px-4 py-5  container" id="schedule">
+    <div class="px-4 py-5 container anchor" id="schedule">
       <h1 class="text-center pb-4">Program Schedule</h1>
 
       <table class="table table-striped">
@@ -635,7 +591,7 @@
         <tbody>
           <tr>
             <td>Registration opens</td>
-            <td class="text-danger-aa">[REGISTRATION OPEN DATE]</td>
+            <td class="text-danger-aa">16 December 2026</td>
           </tr>
           <tr>
             <td>Registration and payment deadline</td>
@@ -648,18 +604,16 @@
         </tbody>
       </table>
       <p class="mb-0">
-        <!-- TODO: upload the schedule PDF to this path -->
-        The detailed session-wise schedule of the workshop is available <a href="docs/[SCHEDULE].pdf" target="_blank" rel="noopener">here</a>.
+        The detailed session-wise schedule of the workshop is available <a href="schedule.html">here</a>.
       </p>
     </div>
   </section>
 
 
 <section class="bg-light">
-  <div class="px-4 py-5  container" id="contact">
+  <div class="px-4 py-5 container anchor" id="contact">
     <h1 class="text-center pb-4">Contact</h1>
-    <!-- TODO: replace [CONTACT EMAIL] in both places below -->
-    <p>Please feel free to reach out to us at <a href="mailto:[CONTACT EMAIL]">[CONTACT EMAIL]</a></p>
+    <p>Please feel free to reach out to us at <a href="mailto:sparc2027iitbhu@gmail.com">sparc2027iitbhu@gmail.com</a></p>
     <address class="mb-0">
       Department of Computer Science and Engineering<br>
       Indian Institute of Technology (BHU) Varanasi<br>
@@ -737,7 +691,7 @@
 
   <!-- Acknowledgment -->
   <section class="bg-light">
-  <div class="px-4 py-5  container" id="acknowledgment">
+  <div class="px-4 py-5 container anchor" id="acknowledgment">
     <h1 class="text-center pb-4">Acknowledgment</h1>
     <p>We express our sincere gratitude to Prof. Amit Patra, Director, IIT (BHU) Varanasi, and Prof. Bhaskar Biswas, Head, Department of Computer Science and Engineering, IIT (BHU) Varanasi, for their encouragement and support in organizing this workshop. We thank all the resource persons for generously sharing their time and expertise, and the student coordinators for their dedicated efforts in planning and conducting the program. We gratefully acknowledge SPARC (Scheme for Promotion of Academic and Research Collaboration), Ministry of Education, Government of India, for supporting this initiative. We are particularly grateful to Dr. Awaneesh Kumar Yadav, Workshop Coordinator, for leading the effort to bring the workshop &ldquo;AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks&rdquo; to life.</p>
   </div>
@@ -746,6 +700,51 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
     crossorigin="anonymous"></script>
+
+  <script>
+    // In-page links (navbar, "See the payment details", ...): scroll to the section
+    // without adding "#about" etc. to the address bar, so it stays ".../index.html".
+    // On phones/tablets the open menu pushes the page down, so close it first and
+    // scroll only once it has closed (otherwise the section ends up under the navbar).
+    (function () {
+      var menu = document.getElementById('navbarNav');
+
+      function clearHash() {
+        if (!location.hash) return;
+        try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* keep the hash */ }
+      }
+
+      document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        var target = document.getElementById(link.getAttribute('href').slice(1));
+        if (!target) return; // e.g. placeholder href="#" links
+        link.addEventListener('click', function (event) {
+          event.preventDefault();
+          var menuOpen = menu && window.bootstrap && menu.classList.contains('show');
+          if (!menuOpen) {
+            target.scrollIntoView(); // smooth + scroll-margin-top come from style.css
+            return;
+          }
+          menu.addEventListener('hidden.bs.collapse', function () { target.scrollIntoView(); }, { once: true });
+          (bootstrap.Collapse.getInstance(menu) || new bootstrap.Collapse(menu, { toggle: false })).hide();
+        });
+      });
+
+      // Arriving with a section in the address (e.g. index.html#faculty from schedule.html):
+      // the browser jumps there; once the page has loaded, line it up again and drop the "#faculty".
+      if (location.hash) {
+        window.addEventListener('load', function () {
+          var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          if (target) {
+            var html = document.documentElement, smooth = html.style.scrollBehavior;
+            html.style.scrollBehavior = 'auto';
+            target.scrollIntoView();
+            html.style.scrollBehavior = smooth;
+          }
+          clearHash();
+        });
+      }
+    })();
+  </script>
 
 </body>
 

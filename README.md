@@ -5,7 +5,7 @@ Website for **AI-Powered ZKP-Based Security Framework Integrating PQC and QKD fo
 Mode: Hybrid – Online / Offline (in person) at Dept. of CSE, IIT (BHU) Varanasi.
 
 Live site: [SITE URL]
-Contact: [CONTACT EMAIL]
+Contact: sparc2027iitbhu@gmail.com
 
 ## Structure
 Plain static site (no build step), served by GitHub Pages from the repository root.
