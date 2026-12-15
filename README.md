@@ -4,13 +4,17 @@ Website for **AI-Powered ZKP-Based Security Framework Integrating PQC and QKD fo
 
 Mode: Hybrid – Online / Offline (in person) at Dept. of CSE, IIT (BHU) Varanasi.
 
+Workshop Coordinator: Prof. Awaneesh Kumar Yadav, IIT (BHU) Varanasi
+Co-organizer: Prof. Aikta Arya, IIT Dharwad
+
 Live site: [SITE URL]
 Contact: sparc2027iitbhu@gmail.com
 
 ## Structure
 Plain static site (no build step), served by GitHub Pages from the repository root.
 
-- `index.html` — the single page (all sections)
+- `index.html` — the main page (all sections)
+- `schedule.html` — Program Schedule page ("coming soon" notice; hidden day-by-day tables, see the comment in the file)
 - `style.css` — theme; all colors are CSS variables in `:root`
 - `assets/images/iitbhu/` — banner photo (`banner.webp`, `banner-sm.webp`; source `image_workshop_1.png`)
   and the top logo strip (`spar-strip.webp`/`.png`, phone split `iitbhu-logo-strip.webp` + `sparc-logo.webp`; source `spar.png`)

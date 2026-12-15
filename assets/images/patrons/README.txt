@@ -4,4 +4,4 @@ Any size works: the page crops it to a square (object-fit: cover), so keep the f
 
 p1.jpg = Prof. Amit Patra, Director, IIT (BHU) Varanasi
 p2.jpg = Prof. Bhaskar Biswas, Head, Department of CSE, IIT (BHU) Varanasi
-p3.png = Dr. Awaneesh Kumar Yadav, Workshop Coordinator; Assistant Professor, Department of CSE, IIT (BHU) Varanasi
+p3.png = Prof. Awaneesh Kumar Yadav, Workshop Coordinator; Assistant Professor, Department of CSE, IIT (BHU) Varanasi
