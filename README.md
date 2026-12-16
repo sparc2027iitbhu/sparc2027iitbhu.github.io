@@ -1,6 +1,6 @@
-# AI-ZKP-PQC-QKD Workshop — IIT (BHU) Varanasi
+# FutureSec 2027 — IIT (BHU) Varanasi
 
-Website for **AI-Powered ZKP-Based Security Framework Integrating PQC and QKD for Next-Generation 5G/6G Networks**, a six-day hybrid workshop organized by the Department of Computer Science and Engineering, IIT (BHU) Varanasi, 28 Jan – 3 Feb 2027 (6 days). Registration deadline: 25 January 2027.
+Website for **FutureSec 2027 – Future-Ready Cybersecurity: AI, Quantum Security and Next-Generation Networks**, a six-day hybrid workshop organized by the Department of Computer Science and Engineering, IIT (BHU) Varanasi, 28 Jan – 3 Feb 2027 (6 days). Registration deadline: 25 January 2027.
 
 Mode: Hybrid – Online / Offline (in person) at Dept. of CSE, IIT (BHU) Varanasi.
 
@@ -19,7 +19,7 @@ Plain static site (no build step), served by GitHub Pages from the repository ro
 - `assets/images/iitbhu/` — banner photo (`banner.webp`, `banner-sm.webp`; source `image_workshop_1.png`)
   and the top logo strip (`spar-strip.webp`/`.png`, phone split `iitbhu-logo-strip.webp` + `sparc-logo.webp`; source `spar.png`)
 - `assets/images/patrons/` — `p1.jpg` … `p3.jpg` (patron messages)
-- `assets/images/resource-persons/` — `p1` … `p10` (mixed .jpg/.jpeg/.png)
+- `assets/images/resource-persons/` — `p1` … `p12` (mixed .jpg/.jpeg/.png)
 - `assets/images/students/` — `p1.jpg`, `p2.jpeg` (student coordinators)
 - `assets/images/payment/` — `upi-qr.png` (UPI QR in the Payment Details card)
 - `docs/` — PDFs linked from the page (payment guidelines, schedule)

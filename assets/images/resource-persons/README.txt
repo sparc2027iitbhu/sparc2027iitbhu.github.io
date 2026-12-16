@@ -12,3 +12,5 @@ p7.jpeg  = Prof. Pradumn K. Pandey, IIT Roorkee
 p8.png   = Prof. Awaneesh Kumar Yadav, IIT (BHU) Varanasi
 p9.jpeg  = Prof. Aikta Arya, IIT Dharwad
 p10.jpeg = Prof. Anuj Sachan, Jawaharlal Nehru University, New Delhi
+p11.jpg  = Prof. Ruchir Gupta, IIT (BHU) Varanasi (placeholder)
+p12.jpg  = Prof. Aparajita Khan, IIT (BHU) Varanasi (placeholder)

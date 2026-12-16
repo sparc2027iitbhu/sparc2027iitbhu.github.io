@@ -939,3 +939,44 @@ a:hover, a:focus {
     color: var(--primary);
 }
 
+
+/* "FutureSec 2027" badge above the hero heading */
+.hero__kicker {
+    display: inline-block;
+    margin: 0.5rem 0 0.75rem;
+    padding: 0.3rem 0.9rem;
+    font-family: var(--headings-font-family);
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);              /* gold on dark violet: 6.3:1 */
+    background: var(--primary-dark);
+    border-radius: 999px;
+}
+
+/* Footer (index.html and schedule.html) */
+.site-footer {
+    padding: 1.25rem 1rem;
+    text-align: center;
+    color: var(--white);
+    font-size: 0.9rem;
+}
+
+/* Justify body paragraphs. Paragraphs that set their own alignment
+   (.text-center, banner, kicker, notes, footer) keep it, because a class
+   selector outranks "section p". */
+section p {
+    text-align: justify;
+    hyphens: auto;
+}
+
+/* Justify the patron/coordinator messages (the text sits in <i>, not <p>).
+   Single-line title and signature are unaffected. */
+.patron > div:last-child {
+    text-align: justify;
+    hyphens: auto;
+}
+.patron__sign {
+    text-align: left;
+}

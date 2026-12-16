@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="12" fill="#2E1A4F"/>
   <rect x="10" y="46" width="44" height="5" rx="2" fill="#C9A227"/>
-  <text x="32" y="38" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">IIT</text>
+  <text x="32" y="38" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">FS</text>
 </svg>
