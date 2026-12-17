@@ -655,6 +655,63 @@ a:hover, a:focus {
     text-align: center;
 }
 
+/* Accommodation notice (Registration section). Text #3d2c00 on #FBF3DA ≈ 13:1. */
+.accommodation {
+    display: flex;
+    gap: 0.9rem;
+    align-items: flex-start;
+    max-width: 860px;
+    margin: 1.5rem auto 2rem;
+    padding: 1rem 1.25rem;
+    background: #FBF3DA;
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    color: #3d2c00;
+}
+
+.accommodation__icon {
+    flex: none;
+    margin-top: 0.1rem;
+    color: #7a5c00;
+}
+
+.accommodation__heading {
+    margin: 0 0 0.3rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #3d2c00;
+}
+
+section .accommodation__text {
+    margin: 0;
+    color: #3d2c00;
+}
+
+/* Phones: give the text the full box width and avoid wide justify gaps. */
+@media (max-width: 575.98px) {
+    .accommodation {
+        flex-direction: column;
+        gap: 0.4rem;
+    }
+
+    section .accommodation__text {
+        text-align: left;
+    }
+}
+
+.venue__note {
+    font-weight: 600;
+    color: var(--text-muted-dark);
+}
+
+.schedule-page__accommodation {
+    margin: 0.25rem 0 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #7a5c00;
+    text-align: center;
+}
+
 @media (max-width: 575.98px) {
     .fees,
     .fees tbody,

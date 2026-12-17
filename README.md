@@ -4,6 +4,8 @@ Website for **FutureSec 2027 – Future-Ready Cybersecurity: AI, Quantum Securit
 
 Mode: Hybrid – Online / Offline (in person) at Dept. of CSE, IIT (BHU) Varanasi.
 
+Offline participants must arrange their own accommodation.
+
 Workshop Coordinator & Organizer: Prof. Awaneesh Kumar Yadav, IIT (BHU) Varanasi
 Co-organizer: Prof. Aikta Arya, IIT Dharwad
 
