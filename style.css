@@ -986,15 +986,6 @@ section .accommodation__text {
     }
 }
 
-/* Role label above a name (Organizing Team cards) */
-.person-role {
-    margin-bottom: 0.25rem;
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--primary);
-}
 
 
 /* "FutureSec 2027" badge above the hero heading */

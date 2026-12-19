@@ -7,7 +7,6 @@ Mode: Hybrid – Online / Offline (in person) at Dept. of CSE, IIT (BHU) Varanas
 Offline participants must arrange their own accommodation.
 
 Workshop Coordinator & Organizer: Prof. Awaneesh Kumar Yadav, IIT (BHU) Varanasi
-Co-organizer: Prof. Aikta Arya, IIT Dharwad
 
 Live site: [SITE URL]
 Contact: sparc2027iitbhu@gmail.com
@@ -21,7 +20,7 @@ Plain static site (no build step), served by GitHub Pages from the repository ro
 - `assets/images/iitbhu/` — banner photo (`banner.webp`, `banner-sm.webp`; source `image_workshop_1.png`)
   and the top logo strip (`spar-strip.webp`/`.png`, phone split `iitbhu-logo-strip.webp` + `sparc-logo.webp`; source `spar.png`)
 - `assets/images/patrons/` — `p1.jpg` … `p3.jpg` (patron messages)
-- `assets/images/resource-persons/` — `p1` … `p12` (mixed .jpg/.jpeg/.png)
+- `assets/images/resource-persons/` — `p1.jpg`, `p2.png`, `p5.jpg`, `p8.png` in use (others are unused)
 - `assets/images/students/` — `p1.jpg`, `p2.jpeg` (student coordinators)
 - `assets/images/payment/` — `upi-qr.png` (UPI QR in the Payment Details card)
 - `docs/` — PDFs linked from the page (payment guidelines, schedule)
